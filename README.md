@@ -1,36 +1,40 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# NODO
 
-## Getting Started
+Plataforma educativa pública e independiente que conecta conceptos, código y práctica mediante seis rutas de programación, redes, ingeniería de software, calidad y robótica. Está construida con Next.js, TypeScript, App Router y contenido MDX.
 
-First, run the development server:
+## Desarrollo
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+La aplicación abre en `http://localhost:3000`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Verificación
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run check:content
+npm run typecheck
+npm run lint
+npm run test:run
+npm run test:e2e
+npm run build
+```
 
-## Learn More
+`check:content` valida 6 cursos, 62 lecciones MDX y 48 experiencias interactivas, además de slugs y referencias.
 
-To learn more about Next.js, take a look at the following resources:
+## Organización
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- `src/content/courses`: una lección MDX por archivo.
+- `src/content/legacy-courses.json`: contenido educativo estructurado migrado.
+- `src/components/lesson`: lector y primitivas educativas.
+- `src/components/simulations`: shell interactivo compartido.
+- `src/app/cursos`: catálogo, syllabus y rutas de lección.
+- `scripts`: generación y validación de contenido.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Despliegue
 
-## Deploy on Vercel
+Copia `.env.example` a la configuración del proveedor y define `NEXT_PUBLIC_SITE_URL` con la URL pública final. La plataforma no necesita API, base de datos ni autenticación.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+El portafolio asociado utiliza `VITE_ACADEMY_URL` para enlazar esta aplicación. Esa variable debe configurarse con la misma URL pública antes del despliegue del portafolio.

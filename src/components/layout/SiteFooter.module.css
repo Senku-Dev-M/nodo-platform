@@ -1,0 +1,16 @@
+.footer { margin-top: 110px; border-top: 3px solid var(--ink); background: var(--signal); }
+.main { display: flex; justify-content: space-between; gap: 40px; padding-block: 52px; }
+.footer strong { font-family: var(--font-display); font-size: 2rem; }
+.footer sup { color: var(--red); }
+.main p { color: var(--ink-2); margin: 8px 0 0; max-width: 550px; font-weight: 600; }
+.links { display: flex; gap: 8px; align-items: flex-start; font-family: var(--font-mono); font-size: .78rem; text-transform: uppercase; }
+.links a { border: 2px solid var(--ink); padding: 8px 11px; background: var(--paper); }
+.links a:hover { background: var(--red); color: white; }
+.credit { border-top: 2px solid var(--ink); background: var(--ink); color: var(--bone); }
+.creditInner { min-height: 68px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+.credit p { margin: 0; color: #c8c5ba; font: 600 .72rem var(--font-mono); text-transform: uppercase; letter-spacing: .05em; }
+.credit p:first-child::before { display: inline-block; width: 8px; height: 8px; margin-right: 10px; border-radius: 50%; background: var(--red); content: ''; }
+.credit p span { color: #66695f; margin-inline: 6px; }
+.credit a { display: inline-flex; align-items: center; gap: 6px; margin-left: 4px; color: var(--signal); border-bottom: 1px solid currentColor; transition: color 160ms ease; }
+.credit a:hover { color: var(--red); }
+@media (max-width: 700px) { .main, .links { flex-direction: column; gap: 12px; } .creditInner { align-items: flex-start; flex-direction: column; gap: 8px; padding-block: 20px; } .credit p { line-height: 1.55; } }

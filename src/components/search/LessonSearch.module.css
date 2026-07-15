@@ -1,0 +1,16 @@
+.controls { position: sticky; top: 82px; z-index: 5; border: 2px solid var(--ink); background: var(--signal); padding: 12px; box-shadow: 7px 7px 0 var(--ink); }
+.controls > label { min-height: 58px; display: flex; align-items: center; gap: 12px; border: 2px solid var(--ink); background: var(--paper); padding: 0 15px; color: var(--ink); }
+.controls input { width: 100%; border: 0; outline: 0; background: transparent; color: var(--ink); font: 500 1.04rem var(--font-reading); }
+.pills { display: flex; gap: 7px; flex-wrap: wrap; margin-top: 11px; }
+.pills button { min-height: 38px; border: 1px solid var(--ink); background: transparent; padding: 6px 12px; color: var(--ink); cursor: pointer; font: 700 .68rem var(--font-mono); text-transform: uppercase; }
+.pills button.active { background: var(--ink); color: var(--signal); }
+.resultCount { color: var(--red); font: 700 .74rem var(--font-mono); text-transform: uppercase; margin: 30px 0 10px; }
+.results { border-top: 2px solid var(--ink); }
+.results a { min-height: 108px; display: flex; align-items: center; justify-content: space-between; gap: 20px; border-bottom: 2px solid var(--ink); padding: 20px 12px; transition: background 170ms ease, padding 170ms ease; }
+.results a:hover { background: var(--signal); padding-inline: 22px; }
+.results small, .results strong, .results em { display: block; }
+.results small { color: var(--red); font: 700 .68rem var(--font-mono); text-transform: uppercase; }
+.results strong { margin: 6px 0; color: var(--ink); font: 700 1.28rem var(--font-display); text-transform: uppercase; }
+.results em { color: var(--muted); font-style: normal; }
+.results svg { flex: none; color: var(--ink); }
+@media (max-width: 600px) { .controls { top: 68px; margin-inline: -5px; box-shadow: 4px 4px 0 var(--ink); } .results em { display: none; } }

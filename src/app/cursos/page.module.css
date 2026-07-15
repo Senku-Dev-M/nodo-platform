@@ -1,0 +1,6 @@
+.page { padding-top: 72px; }
+.header { position: relative; max-width: 980px; margin-bottom: 54px; border-left: 12px solid var(--red); padding-left: 28px; }
+.header > span { position: absolute; right: 0; top: 4px; padding: 6px 9px; border: 2px solid var(--ink); background: var(--signal); font: 700 .66rem var(--font-mono); }
+.header h1 { font-size: clamp(4rem,9vw,8rem); margin: 18px 0 22px; letter-spacing: -.07em; text-transform: uppercase; }
+.header > p:last-child { color: var(--ink-2); font-size: 1.18rem; max-width: 690px; font-weight: 500; }
+@media (max-width: 650px) { .page { padding-top: 48px; } .header { padding-left: 18px; border-left-width: 7px; } .header > span { position: static; display: inline-block; margin-bottom: 18px; } }
